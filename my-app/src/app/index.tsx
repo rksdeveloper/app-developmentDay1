@@ -9,7 +9,7 @@ const App = () => {
     <View style={{margin:30}}>
       <Text style={{ fontSize: 30 }}>{name}</Text>
       <Text style={{ fontSize: 30 }}>{age}</Text>
-      <Text style={{ fontSize: 30 }}>{age}</Text>
+      <Text style={{ fontSize: 30 }}>{email}</Text>
     </View>
 
   );
